@@ -158,7 +158,7 @@ export default function ForecastChartCard({ corridor }) {
                     : 'bg-red-500/20 border-red-600'
                 }`}
               />
-              {isSafe ? 'Faixa Estável' : 'Risco Oculto (Margem RotaClima)'}
+              {isSafe ? 'Faixa Estável' : 'Risco Oculto (Margem Hidrorota)'}
             </span>
           </div>
 

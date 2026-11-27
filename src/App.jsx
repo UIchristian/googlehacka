@@ -113,7 +113,7 @@ export default function App() {
       return;
     }
 
-    const speechText = `Resumo executivo RotaClima Pro para ${
+    const speechText = `Resumo executivo Hidrorota para ${
       activeCorridor.corridorName
     }. Decisão: ${activeCorridor.decisionBadge}. ${
       activeCorridor.verdictHeadline
@@ -148,14 +148,14 @@ export default function App() {
 
   const handleExportExecutiveSummary = () => {
     const content = [
-      `# Resumo Executivo de Despacho — RotaClima Pro (SaaS B2B)`,
+      `# Resumo Executivo de Despacho — Hidrorota (SaaS B2B)`,
       `**Empresa:** Distribuidora TransBrasil Ltda. (Plano Empresarial Pro)`,
       `**Corredor Analisado:** ${activeCorridor.corridorName} (${activeCorridor.regionShort} • ${activeCorridor.code})`,
       `**Decisão Recomendada:** ${activeCorridor.decisionBadge} — ${activeCorridor.verdictHeadline}`,
       ``,
       `## 1. Diagnóstico Hidrológico Calibrado`,
       `- Previsão Comum (Google Flood API): ${fmt(activeCorridor.forecast.rawApi)} m`,
-      `- Margem de Segurança RotaClima (Python + ANA): ${activeCorridor.forecast.calibratedMargin}`,
+      `- Margem de Segurança Hidrorota (Python + ANA): ${activeCorridor.forecast.calibratedMargin}`,
       `- Nível Real Esperado: ${fmt(activeCorridor.forecast.expectedReal)} m (Limite de atenção P75: ${fmt(activeCorridor.p75Level)} m)`,
       `- Confiabilidade da Estação: ${activeCorridor.reliabilityScore}/100 (${activeCorridor.gaps.gapCount} falhas históricas de sinal, máx. ${activeCorridor.gaps.maxGapDays} dias)`,
       ``,
@@ -175,7 +175,7 @@ export default function App() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `resumo-executivo-rotaclima-${activeCorridor.code.toLowerCase()}.md`;
+    a.download = `resumo-executivo-hidrorota-${activeCorridor.code.toLowerCase()}.md`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -217,7 +217,7 @@ export default function App() {
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="font-display font-bold text-lg tracking-tight text-slate-900">
-                  RotaClima <span className="text-blue-700">Pro</span>
+                  Hidro<span className="text-blue-700">rota</span>
                 </span>
                 <span className="hidden md:inline-flex items-center gap-1.5 rounded-full bg-slate-100 border border-slate-200 px-2.5 py-0.5 text-[11px] font-semibold text-slate-700">
                   <Building2 className="w-3 h-3 text-blue-700" />

@@ -73,7 +73,7 @@ export default function AuditDatasetModal({
 
   const handleExport = () => {
     const lines = [
-      `# Auditoria Oficial das 7 Estações — RotaClima Pro (Rios em Foco)`,
+      `# Auditoria Oficial das 7 Estações — Hidrorota (Rios em Foco)`,
       `Total analisado: ${totalRecords.toLocaleString('pt-BR')} pares diários (${rows.length} estações).`,
       `Viés negativo na subida: ${risingUnderCount}/${rows.length} estações.`,
       ``,
@@ -98,7 +98,7 @@ export default function AuditDatasetModal({
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'auditoria-7-estacoes-rotaclima-pro.md';
+    a.download = 'auditoria-7-estacoes-hidrorota.md';
     a.click();
     URL.revokeObjectURL(url);
   };

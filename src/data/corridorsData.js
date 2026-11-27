@@ -110,7 +110,7 @@ export const CORRIDORS = [
       ],
       carrierActionLabel: 'BR-364 km 12 com alto risco de alagamento — Retenção de 36h ou desvio AC-040',
       carrierName: 'Transportadora NorteLog • 14 Motoristas',
-      carrierMessage: `🔴 *BOLETIM DE DESPACHO — ROTACLIMA PRO*
+      carrierMessage: `🔴 *BOLETIM DE DESPACHO — HIDROROTA*
 Corredor Norte (Rio Acre • ANA_13578000)
 
 *DECISÃO: SEGURAR DESPACHO POR 36h*
@@ -203,7 +203,7 @@ Confirme o recebimento com a Torre Logística.`,
       ],
       carrierActionLabel: 'BR-262 Pantanal em atenção — Operar com rota alta e janela diurna',
       carrierName: 'Frota Centro-Oeste • 9 Bitrens',
-      carrierMessage: `🟡 *BOLETIM DE DESPACHO — ROTACLIMA PRO*
+      carrierMessage: `🟡 *BOLETIM DE DESPACHO — HIDROROTA*
 Corredor Centro-Oeste (Pantanal • ANA_66910000)
 
 *DECISÃO: DESVIAR ROTA / JANELA DIURNA*
@@ -295,7 +295,7 @@ Bom trajeto e direção defensiva!`,
       ],
       carrierActionLabel: 'BR-070 / BR-364 livres — Despacho regular autorizado',
       carrierName: 'Frota Cerrado MT • 14 Motoristas',
-      carrierMessage: `🟢 *BOLETIM DE DESPACHO — ROTACLIMA PRO*
+      carrierMessage: `🟢 *BOLETIM DE DESPACHO — HIDROROTA*
 Corredor Cerrado (Alto Paraguai • ANA_66070004)
 
 *DECISÃO: ENVIO LIBERADO (OPERAÇÃO NORMAL)*
@@ -387,7 +387,7 @@ Boa viagem a toda equipe!`,
       ],
       carrierActionLabel: 'Acesso fluvial Solimões — Validar calado local antes de descer à rampa',
       carrierName: 'Operação Multimodal Solimões • 11 Motoristas',
-      carrierMessage: `🟡 *BOLETIM DE DESPACHO — ROTACLIMA PRO*
+      carrierMessage: `🟡 *BOLETIM DE DESPACHO — HIDROROTA*
 Corredor Amazônico (Rio Solimões • ANA_12351000)
 
 *DECISÃO: ENVIO COM CAUTELA (CONFERÊNCIA LOCAL)*
@@ -480,7 +480,7 @@ Confirme recebimento com a Central.`,
       ],
       carrierActionLabel: 'BR-153 liberada • Cautela em acessos vicinais próximos ao rio',
       carrierName: 'Frota Norte-Sul • 10 Motoristas',
-      carrierMessage: `🟡 *BOLETIM DE DESPACHO — ROTACLIMA PRO*
+      carrierMessage: `🟡 *BOLETIM DE DESPACHO — HIDROROTA*
 Corredor Tocantins-Araguaia (ANA_27110000)
 
 *DECISÃO: ENVIO COM CAUTELA*
@@ -568,7 +568,7 @@ Corredor Tocantins-Araguaia (ANA_27110000)
       ],
       carrierActionLabel: 'BR-316 em cautela — Checar telemetria ativa contra lacunas',
       carrierName: 'Frota Meio-Norte • 8 Motoristas',
-      carrierMessage: `🟡 *BOLETIM DE DESPACHO — ROTACLIMA PRO*
+      carrierMessage: `🟡 *BOLETIM DE DESPACHO — HIDROROTA*
 Corredor Meio-Norte (Parnaíba • ANA_34251000)
 
 *DECISÃO: ENVIO COM CAUTELA*
@@ -656,7 +656,7 @@ Corredor Meio-Norte (Parnaíba • ANA_34251000)
       ],
       carrierActionLabel: 'BR-282 / BR-116 em cautela — Antecipar saída antes da frente fria',
       carrierName: 'Frota SulLog • 12 Motoristas',
-      carrierMessage: `🟡 *BOLETIM DE DESPACHO — ROTACLIMA PRO*
+      carrierMessage: `🟡 *BOLETIM DE DESPACHO — HIDROROTA*
 Corredor Sul (Rio Canoas • ANA_71350001)
 
 *DECISÃO: ENVIO COM CAUTELA*
